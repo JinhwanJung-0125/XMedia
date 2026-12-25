@@ -1,0 +1,21 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>미디어만 · X</title>
+<style>
+body{width:306px;background:#101925;color:#f4f8ff;font:14px/1.5 "Malgun Gothic",sans-serif;margin:20px}
+h1{font-size:21px;margin:0}small,p{color:#a8bbd1;font-size:12px}
+label,footer{display:flex;align-items:center;justify-content:space-between;margin:14px 0}
+header{border-bottom:1px solid #334154;padding-bottom:4px}
+input{appearance:none;background:#54647a;border-radius:24px;width:36px;height:21px;cursor:pointer}
+input:before{content:"";display:block;background:white;border-radius:50%;width:15px;height:15px;margin:3px}
+input:checked{background:#137fd1}input:checked:before{transform:translateX(15px)}
+textarea{width:100%;box-sizing:border-box;background:#192638;color:#dfebff;border:1px solid #405673;border-radius:10px;padding:10px;font:13px/1.6 inherit;resize:vertical}
+button{background:none;color:#83d6ff;border:none;cursor:pointer;padding:0}output{font-size:12px;color:#66e3bc}
+</style>
+<header><h1>미디어만 · X</h1><small>홈의 추천 · 팔로잉 탭에 적용됩니다</small>
+<label>사진과 영상만 보기<input type="checkbox" id="enabled"></label></header>
+<label>게시물 본문 접기<input type="checkbox" id="captions"></label>
+<label>오른쪽 트렌드 영역 숨기기<input type="checkbox" id="sidebar"></label>
+<label>정치 및 지정 단어가 있는 글 숨기기<input type="checkbox" id="politics"></label>
+<textarea id="words" aria-label="숨길 단어" rows="6"></textarea>
+<p>쉼표 또는 줄바꿈으로 구분하세요. 본문과 사진 대체 텍스트에서 띄어쓰기와 대소문자를 무시하고 찾습니다.</p>
+<footer><button id="reset">기본 단어 복원</button><output id="status"></output></footer>
+<script src="defaults.js"></script><script src="popup.js"></script></html>

@@ -1,0 +1,5 @@
+[data-xm-block] { display:none!important }
+[data-xm-fold] [data-testid="tweetText"], [data-xm-fold] [data-testid="tweet-text-show-more-link"] { display:none!important }
+html.xm-sidebar [data-testid="sidebarColumn"] { visibility:hidden!important }
+.xm-toggle {background:transparent;color:inherit;border:1px solid #8999a666;border-radius:18px;font:12px system-ui;cursor:pointer;padding:4px 12px;margin:4px 0;align-self:flex-start}
+.xm-toggle:hover {background:#199cea22}

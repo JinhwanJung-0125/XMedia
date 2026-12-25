@@ -1,0 +1,12 @@
+node_modules/
+.local/
+build/
+*.jks
+*.keystore
+*.class
+*.apk
+*.zip
+local.properties
+.idea/
+.gradle/
+Thumbs.db

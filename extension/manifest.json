@@ -1,0 +1,9 @@
+{
+ "manifest_version":3,
+ "name":"미디어만 · X",
+ "description":"X 홈에서 사진과 영상만 남기고 본문과 정치 키워드가 포함된 게시물을 숨깁니다.",
+ "version":"1.0.0",
+ "permissions":["storage"],
+ "action":{"default_popup":"popup.html"},
+ "content_scripts":[{"matches":["https://x.com/*"],"js":["defaults.js","feed.js"],"css":["feed.css"]}]
+}
